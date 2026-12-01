@@ -5,12 +5,10 @@ license: MIT
 compatibility: Requer Node.js 18+, o pacote npm `playwright` e Microsoft Edge. Gera mídia em site externo; precisa de login Google em perfil local.
 ---
 
-# Skill: Google Flow
-
 # Google Flow
 
 **Regra padrão:** gerar sempre no **modo oculto** (headless, sem janela). Só use
-`--visivel` para depurar. Ao terminar, mostre o vídeo com `tools.browser.preview`.
+`--visivel` para depurar. Ao terminar, mostre o vídeo ao usuário (veja "Mostrar o resultado ao usuário").
 
 Automatiza a geração de vídeos no **Google Flow** usando o Edge real do usuário
 (perfil dedicado com login Google salvo) conectado por CDP. O script abre o
