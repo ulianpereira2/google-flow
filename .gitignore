@@ -1,0 +1,13 @@
+node_modules/
+package-lock.json
+
+# artefatos gerados ao rodar os scripts
+*.log
+debug-*.png
+pavo-erro.png
+pavo-erro.txt
+*-debug-canvas.log
+
+# sistemas
+.DS_Store
+Thumbs.db
