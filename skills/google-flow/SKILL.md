@@ -194,10 +194,10 @@ node scripts/flow.js "movimento de câmera para a direita, luz de neon pulsando"
 ## Validação feita
 
 - `--check` em headless com sessão salva: OK.
-- **Vídeo** de ponta a ponta na conta 2 (`ulianpereira1978@gmail.com`): prompt →
+- **Vídeo** de ponta a ponta na conta de teste B: prompt →
   envio → card concluído em ~55 s → editor → download **720p MP4 (8 MB)**: OK.
 - **Imagem** de ponta a ponta (0 créditos): download **1K JPG (750 KB)**: OK.
-- Conta 1 (`ulianpereira2@gmail.com`): 0 créditos de vídeo; o script aborta com
+- Conta de teste A: 0 créditos de vídeo; o script aborta com
   mensagem clara antes de tentar.
 - `--baixar <url do editor>`: baixa mídia existente sem gastar créditos: OK.
 

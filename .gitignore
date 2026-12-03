@@ -4,9 +4,22 @@ package-lock.json
 # artefatos gerados ao rodar os scripts
 *.log
 debug-*.png
-pavo-erro.png
-pavo-erro.txt
+debug-*.json
+debug-*.out
+debug-*.js
+flow-dom.txt
+.debug/
+pavo-erro.*
 *-debug-canvas.log
+
+# saídas de mídia geradas
+*.mp4
+*.webm
+*.mov
+*.webp
+*.jpg
+*.jpeg
+*.png
 
 # sistemas
 .DS_Store
